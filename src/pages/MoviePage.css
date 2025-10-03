@@ -1,0 +1,422 @@
+.movie-page {
+  padding: 20px;
+  margin-top: 80px;
+}
+
+
+
+.movie-page img {
+  max-width: 300px;
+  border-radius: 5px;
+}
+
+.green_t {
+  color: #00ae11;
+}
+
+.white_t {
+  color: white;
+}
+
+.title {
+  font-size: 40px;
+}
+
+.info {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: end;
+}
+
+.fav-btn {
+  background: linear-gradient(135deg, #a8ff78, #78ffd6);
+  /* Lime-yashil gradient */
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #0d3b0d;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(120, 255, 214, 0.5);
+  margin-top: 10px;
+  margin-bottom: 10px;
+  width: 340px;
+}
+
+.fav-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(120, 255, 120, 0.6);
+}
+
+.fav-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.4);
+  transition: 0.5s;
+}
+
+.fav-btn:hover::after {
+  left: 100%;
+}
+
+.fav-btn.active {
+  background: linear-gradient(135deg, #0eeb5f, #00ae11);
+  box-shadow: 0 6px 25px rgba(0, 255, 136, 0.36);
+  color: #003300;
+}
+
+
+.comments {
+  background-color: #e6f5e6;
+  /* och yashil fon */
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 30px auto;
+  color: #1a3d1a;
+  /* matn rangi qoraygan yashil */
+  font-family: 'Nabla', cursive;
+  box-shadow: 0 4px 15px rgba(50, 205, 50, 0.2);
+  /* yumshoq yashil soya */
+}
+
+.comments h3 {
+  margin-bottom: 15px;
+  font-size: 24px;
+  color: #32cd32;
+  /* sarlavha yorqin yashil */
+}
+
+.comments ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.comments ul li {
+  background-color: #c8e6c9;
+  /* yumshoq yashil komment blok */
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: background 0.3s;
+}
+
+.comments ul li:hover {
+  background-color: #b2dfdb;
+  /* hover effekti biroz boshqa yashil */
+}
+
+.comments textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #a5d6a7;
+  resize: none;
+  font-family: 'Nabla', cursive;
+  font-size: 16px;
+  margin-bottom: 10px;
+  background-color: #f0fff0;
+  color: #1a3d1a;
+}
+
+.comments textarea::placeholder {
+  color: #6a9c6a;
+}
+
+.comments button {
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(45deg, #81c784, #66bb6a);
+  /* yorqin yashil button */
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.comments button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(102, 187, 106, 0.5);
+}
+
+
+.movie_flex2 {
+  display: flex;
+  gap: 50px;
+}
+
+
+
+
+/* ⭐ Rating box */
+.rating-box {
+  margin-top: 20px;
+  background: rgba(0, 255, 128, 0.05);
+  border: 1px solid #32ff7e;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(50, 255, 126, 0.2);
+}
+
+.stars {
+  font-size: 28px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.star {
+  color: #ccc;
+  transition: transform 0.2s, color 0.3s;
+}
+
+.star:hover {
+  transform: scale(1.3) rotate(-5deg);
+}
+
+.star.active {
+  color: limegreen;
+  text-shadow: 0 0 10px rgba(0, 255, 100, 0.7);
+}
+
+.your-rate {
+  font-size: 18px;
+  color: #ddd;
+}
+
+/* 👤 User ratings */
+.user-ratings {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(0, 255, 128, 0.08);
+  padding: 8px 12px;
+  border-radius: 50px;
+  box-shadow: 0 0 5px rgba(0, 255, 128, 0.3);
+}
+
+.user .avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #32ff7e;
+}
+
+.user .uname {
+  font-weight: bold;
+  color: #fff;
+  flex: 1;
+}
+
+.user-stars {
+  font-size: 18px;
+  color: gold;
+  letter-spacing: 2px;
+}
+
+.avatar {
+  width: 50px;
+  /* rasm kengligi */
+  height: 30px;
+  /* rasm balandligi */
+  border-radius: 50% / 50%;
+  /* uzunasiga dumaloq shakl */
+  object-fit: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+.dcp {
+  margin-top: 70px;
+}
+
+.dcp_h3 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  font-family: "Pacifico", cursive;
+}
+
+.dcp_text {
+  font-family: "Montserrat", sans-serif;
+  line-height: 24px;
+}
+
+
+
+
+/* Background video */
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  opacity: 0.3;
+  /* shaffoflik, 0.1 - 0.5 o'rtasida o'zgartirish mumkin */
+  pointer-events: none;
+  /* video ustiga kliklarni oldini oladi */
+}
+
+/* Movie content ustida qolishi uchun */
+.movie_flex,
+.comments,
+.info {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+
+
+.trailer-box {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.trailer-box h3 {
+  margin-bottom: 15px;
+  color: #00c853;
+}
+
+.stars .star {
+  font-size: 30px;
+  cursor: pointer;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.stars .star.active {
+  color: #00e676;
+}
+
+.user-ratings {
+  margin-top: 15px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+}
+
+.user .avatar {
+  width: 35px;
+  height: 35px;
+  background: #00c853;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.user .uname {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+
+.movie-page {
+  position: relative;
+  min-height: 100vh;
+  color: white;
+  overflow: hidden;
+}
+
+
+
+.trailer-box {
+  position: relative;
+  margin: 40px auto;
+  max-width: 800px; /* kengligi */
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 10px;
+}
+
+.trailer-box::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border-radius: 22px;
+  background: linear-gradient(90deg, lime, cyan, lime);
+  background-size: 400% 300%;
+  animation: borderMove 4s linear infinite;
+  z-index: 0;
+}
+
+.trailer-box iframe {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 450px; /* balandligi */
+  border-radius: 16px;
+  border: none;
+}
+
+
+/* Animatsiya */
+@keyframes borderMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 300% 50%;
+  }
+}
+
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .movie-img {
+    width: 220px;
+    height: 300px;
+  }
+
+  .movie_flex2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .title {
+    font-size: 20px;
+    margin-top: 3px;
+    margin-bottom: 3px;
+  }
+
+  .fav-btn {
+    width: 120px;
+    font-size: 12px;
+  }
+}

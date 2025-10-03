@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courgette&family=Pacifico&display=swap');
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.574);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.iTv {
+  font-size: 30px;
+  font-family: "Pacifico", cursive;
+  color: limegreen;
+}
+
+.logo_it {
+  font-size: 50px;
+  color: limegreen;
+}
+
+.nav_flex {
+  display: flex;
+  gap: 20px;
+}
+
+
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  position: fixed;
+  width: 100%;
+  background: var(--bg);
+  color: var(--text);
+  z-index: 1000;
+  transition: background 0.3s;
+}
+
+
+
+.nav_flex {
+  display: flex;
+  gap: 20px;
+}
+
+.nav_flex.open {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background: var(--bg);
+  padding: 10px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nav_a {
+  color: white;
+  border: none;
+  background: none;
+  font-size: larger;
+font-family: "Montserrat", sans-serif;
+
+}
+
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Hamburger menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: var(--text);
+  transition: 0.3s;
+}
+
+/* Hamburger animations */
+.rotate1 {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.rotate2 {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+.fade {
+  opacity: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav_flex {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+
+
+
+
+
+/* --- Modern theme toggle --- */
+.theme-toggle {
+  --w: 54px;
+  --h: 30px;
+  --pad: 4px;
+  --knob-size: 22px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: var(--w);
+  height: var(--h);
+  padding: 0 var(--pad);
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.06));
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(2, 6, 23, 0.28);
+  transition: background 300ms ease, box-shadow 300ms ease;
+  color: #fff;
+  font-size: 12px;
+}
+
+/* icons (sun left, moon right) */
+.theme-toggle .tt-icon {
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0.7;
+  transition: opacity 200ms ease, transform 300ms ease;
+  user-select: none;
+}
+
+/* the sliding knob */
+.theme-toggle .tt-knob {
+  position: absolute;
+  left: 4px;
+  top: 50%;
+  transform: translateY(-50%) translateX(0);
+  width: var(--knob-size);
+  height: var(--knob-size);
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffffff, #f1f5f9);
+  box-shadow: 0 4px 10px rgba(2, 6, 23, 0.35), inset 0 -2px 4px rgba(0, 0, 0, 0.06);
+  transition: transform 300ms cubic-bezier(.2, .9, .2, 1), background 300ms ease;
+  z-index: 2;
+}
+
+/* light state */
+.theme-toggle.light {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.06));
+}
+
+.theme-toggle.light .tt-icon.tt-sun {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.theme-toggle.light .tt-icon.tt-moon {
+  opacity: 0.35;
+  transform: scale(0.9);
+}
+
+/* dark state (knob to right) */
+.theme-toggle.dark {
+  background: linear-gradient(90deg, rgba(253, 253, 253, 0.45), rgba(2, 6, 23, 0.6));
+}
+
+.theme-toggle.dark .tt-knob {
+  transform: translateY(-50%) translateX(calc(var(--w) - var(--knob-size) - (var(--pad) * 2)));
+  background: linear-gradient(180deg, #111827, #0b1220);
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6), inset 0 2px 6px rgba(255, 255, 255, 0.02);
+}
+
+.theme-toggle.dark .tt-icon.tt-sun {
+  opacity: 0.35;
+  transform: scale(0.9);
+}
+
+.theme-toggle.dark .tt-icon.tt-moon {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* focus / keyboard accessibility */
+.theme-toggle:focus {
+  outline: 3px solid rgba(0, 200, 83, 0.318);
+  outline-offset: 3px;
+}
+
+/* small-screen tweak */
+@media (max-width: 420px) {
+  .theme-toggle {
+    --w: 46px;
+    --h: 26px;
+    --knob-size: 20px;
+  }
+}

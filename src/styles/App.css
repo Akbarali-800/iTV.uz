@@ -1,0 +1,19 @@
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  main {
+    flex: 1;
+    /* padding: 20px; */
+  }
+  
+  /* Footer oddiy */
+  footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+  }
+  

@@ -1,0 +1,56 @@
+.premium-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background: gold;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+    transition: transform 0.2s;
+  }
+  .premium-btn:hover {
+    transform: scale(1.1);
+  }
+  
+  .premium-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    background: #f5f5f5;
+    z-index: 1001;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    animation: slideDown 0.3s ease;
+  }
+  
+  .premium-modal input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .premium-modal button {
+    padding: 8px 12px;
+    border: none;
+    background: limegreen;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  @keyframes slideDown {
+    0% { transform: translate(-50%, -60%); opacity: 0; }
+    100% { transform: translate(-50%, -50%); opacity: 1; }
+  }
+  

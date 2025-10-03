@@ -1,0 +1,158 @@
+.chat-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: limegreen;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.chat-panel {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100%;
+    background: #111;
+    color: white;
+    box-shadow: -4px 0 12px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    transition: right 0.3s ease;
+    z-index: 1000;
+}
+
+.chat-panel.open {
+    right: 0;
+}
+
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: limegreen;
+    color: white;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.msg {
+    display: flex;
+    align-items: flex-start;
+    margin: 8px 0;
+    max-width: 85%;
+}
+
+.msg .avatar {
+    font-size: 22px;
+    margin-right: 8px;
+}
+
+.msg.user {
+    align-self: flex-end;
+    background: limegreen;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 18px 0 18px 18px;
+    margin-left: 40px;
+}
+
+.msg.user .avatar {
+    order: 2;
+    margin-left: 8px;
+    margin-right: 0;
+}
+
+.msg.ai {
+    align-self: flex-start;
+    background: #333;
+    padding: 8px 12px;
+    border-radius: 0 18px 18px 18px;
+}
+
+
+.typing {
+    display: flex;
+    align-items: center;
+    font-style: italic;
+    color: #aaa;
+}
+
+.typing .dots {
+    display: flex;
+    gap: 4px;
+    margin-left: 5px;
+}
+
+.typing .dots span {
+    width: 6px;
+    height: 6px;
+    background: #aaa;
+    border-radius: 50%;
+    animation: blink 1s infinite;
+}
+
+.typing .dots span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+.typing .dots span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes blink {
+    0% { opacity: 0.2; }
+    50% { opacity: 1; }
+    100% { opacity: 0.2; }
+}
+
+.chat-input {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #333;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+.chat-input button {
+    margin-left: 8px;
+    background: limegreen;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.x_btn {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background: none;
+    color: white;
+    transition: .3s ease;
+}
+
+.x_btn:hover {
+    color: red;
+    border: 2px solid red;
+    box-shadow: 0 0 20px 2px red;
+} 
+
+
+

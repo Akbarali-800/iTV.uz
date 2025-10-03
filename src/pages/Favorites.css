@@ -1,0 +1,30 @@
+.favorites {
+  padding: 20px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+h2 {
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+
+
+/* Filmlar ro‘yxati qismi */
+.movies-section {
+  width: 100%;
+  max-width: 1000px;
+  margin-top: 20px;
+  padding: 20px;
+}
